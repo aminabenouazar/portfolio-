@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amina Benouazar - Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <a href="#home">Amina Benouazar</a>
+      </div>
+      <ul class="nav-menu">
+        <li><a href="#home" class="nav-link">Accueil</a></li>
+        <li><a href="#about" class="nav-link">Profil</a></li>
+        <li><a href="#projects" class="nav-link">Projets</a></li>
+        <li><a href="#skills" class="nav-link">Compétences</a></li>
+        <!-- correction : menu Contact pointe vers #contact-form -->
+        <li><a href="#contact-form" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="hamburger">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="hero-container">
+      <div class="hero-content">
+        <h1 class="hero-title">Bonjour, je suis <span class="highlight">Amina Benouazar</span></h1>
+        <h2 class="hero-subtitle">Future Data Scientist</h2>
+        <p class="hero-description">
+          Passionnée par la Data Science et les solutions SAP pour optimiser les processus financiers.
+        </p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">Voir mes projets</a>
+          <!-- correction ici -->
+          <a href="#contact-form" class="btn btn-secondary">Me contacter</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="hero-avatar">
+          <i class="fas fa-database"></i>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- À propos -->
+  <section id="about" class="about">
+    <div class="container">
+      <h2 class="section-title">À propos</h2>
+      <div class="about-content">
+        <div class="about-text">
+          <p>
+            Je suis étudiante en ingénierie digitale pour la finance à l’ENSIAS. 
+            Mon objectif est de devenir Data Scientist spécialisée dans l’analyse financière et les solutions SAP.
+          </p>
+          <div class="about-stats">
+            <div class="stat"><h3>ENSIAS</h3><p>Ingénierie Digitale pour la Finance </p></div>
+            <div class="stat"><h3>CPGE</h3><p>Technologie & Sciences Industrielles</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projets -->
+  <section id="projects" class="projects">
+    <div class="container">
+      <h2 class="section-title">Mes Projets</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <div class="project-image"><i class="fas fa-qrcode"></i></div>
+          <div class="project-content">
+            <h3 class="project-title">PAYQR – Fintech Hackathon</h3>
+            <p class="project-description">Application de paiements via QR codes pour des transactions instantanées.</p>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-image"><i class="fas fa-shield-alt"></i></div>
+          <div class="project-content">
+            <h3 class="project-title">Détection d’anomalies</h3>
+            <p class="project-description">Modèles prédictifs Big Data pour identifier les fraudes financières.</p>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-image"><i class="fas fa-chart-line"></i></div>
+          <div class="project-content">
+            <h3 class="project-title">Tableau de bord interactif</h3>
+            <p class="project-description">Prétraitement de 4 ans de ventes Chocodor, visualisation et prédiction.</p>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="project-image"><i class="fas fa-university"></i></div>
+          <div class="project-content">
+            <h3 class="project-title">Corporate Finance</h3>
+            <p class="project-description">Étude d’investissement et analyse de la BCVM.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Compétences -->
+  <section id="skills" class="skills">
+    <div class="container">
+      <h2 class="section-title">Compétences</h2>
+      <div class="skills-content">
+        <div class="skills-category">
+          <h3 class="category-title">Techniques</h3>
+          <div class="skills-grid">
+            <div class="skill-item"><h4>Langages</h4>
+              <div class="skill-tags"><span class="skill-tag">Python</span><span class="skill-tag">C</span><span class="skill-tag">HTML</span><span class="skill-tag">CSS</span></div>
+            </div>
+            <div class="skill-item"><h4>Data & BI</h4>
+              <div class="skill-tags"><span class="skill-tag">SQL</span><span class="skill-tag">MySQL</span><span class="skill-tag">BigQuery</span><span class="skill-tag">Power BI</span><span class="skill-tag">Excel</span></div>
+            </div>
+            <div class="skill-item"><h4>Machine Learning</h4>
+              <div class="skill-tags"><span class="skill-tag">ML</span></div>
+            </div>
+            <div class="skill-item"><h4>Programmation</h4>
+              <div class="skill-tags"><span class="skill-tag">POO</span></div>
+            </div>
+            <div class="skill-item"><h4>ERP</h4>
+              <div class="skill-tags"><span class="skill-tag">SAP FI</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="skills-category">
+          <h3 class="category-title">Soft Skills</h3>
+          <div class="soft-skills-grid">
+            <div class="soft-skill"><i class="fas fa-lightbulb"></i><h4>Problem-solving</h4></div>
+            <div class="soft-skill"><i class="fas fa-clock"></i><h4>Gestion du temps</h4></div>
+            <div class="soft-skill"><i class="fas fa-users"></i><h4>Collaboration</h4></div>
+            <div class="soft-skill"><i class="fas fa-graduation-cap"></i><h4>Apprentissage rapide</h4></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certificats -->
+  <section id="certificates" class="certificates">
+    <div class="container">
+      <h2 class="section-title">Certificats</h2>
+      <div class="certificates-grid">
+        <div class="certificate-card">
+          <i class="fas fa-certificate"></i>
+          <h3>Introduction to Excel</h3>
+          <p>Data Science 365</p>
+        </div>
+        <div class="certificate-card">
+          <i class="fas fa-certificate"></i>
+          <h3>Analyser les données pour répondre aux questions</h3>
+          <p>Google</p>
+        </div>
+        <div class="certificate-card">
+          <i class="fas fa-certificate"></i>
+          <h3>Introduction to Data and Data Science</h3>
+          <p>Data Science 365</p>
+        </div>
+        <div class="certificate-card">
+          <i class="fas fa-certificate"></i>
+          <h3>SAP Professional Fundamentals</h3>
+          <p>SAP</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact-form" class="contact">
+    <div class="container">
+      <h2 class="section-title">Contact</h2>
+      <div class="contact-content">
+        <div class="contact-info">
+          <h3>Restons connectés</h3>
+          <div class="contact-methods">
+            <div class="contact-method"><i class="fas fa-phone"></i><div><h4>Téléphone</h4><p>+212 706238255</p></div></div>
+            <div class="contact-method"><i class="fas fa-envelope"></i><div><h4>Email</h4><p>aminabenouzar@gmail.com</p></div></div>
+          </div>
+          <div class="social-links">
+            <a href="https://www.linkedin.com/in/amina-benouazar-370740270/" target="_blank" class="social-link"><i class="fab fa-linkedin"></i></a>
+            <a href="https://github.com/aminabenouzar" target="_blank" class="social-link"><i class="fab fa-github"></i></a>
+          </div>
+        </div>
+        <div class="contact-form">
+          <form action="#" method="post">
+            <div class="form-group"><label for="name">Nom</label><input type="text" id="name" required></div>
+            <div class="form-group"><label for="email">Email</label><input type="email" id="email" required></div>
+            <div class="form-group"><label for="subject">Sujet</label><input type="text" id="subject" required></div>
+            <div class="form-group"><label for="message">Message</label><textarea id="message" rows="5" required></textarea></div>
+            <button type="submit" class="btn btn-primary">Envoyer</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <p>&copy; 2025 Amina Benouzar. Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
